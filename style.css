@@ -1,0 +1,35 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f2f5f4; color: #20342f; font: 16px Arial, sans-serif }
+main { max-width: 760px; margin: 24px auto; padding: 26px; background: white; border: 1px solid #d6dfdb; border-radius: 14px }
+header, form, section, nav, article, footer { display: flex; align-items: center; gap: 10px }
+header, footer { justify-content: space-between; flex-wrap: wrap }
+h1 { margin: 0; font-size: 30px }
+span, small, p { color: #526661 }
+span, .remove { font-size: 14px }
+form { margin: 22px 0 10px }
+input, select, button { font: inherit; border-radius: 7px; padding: 10px 12px }
+input, select { background: white; color: inherit; border: 1px solid #c8d4cf; min-width: 0 }
+input, article div { flex: 1; min-width: 0 }
+input:focus { outline: 2px solid #21826b }
+button, select { cursor: pointer }
+button { border: none; background: transparent; color: inherit }
+button:hover { background: #edf4f1 }
+button:disabled { opacity: .53; cursor: default }
+.primary, .check[aria-pressed=true] { background: #126854; color: white }
+nav { margin: 16px 0 8px; gap: 3px }
+nav [aria-pressed=true] { background: #d9f1e7; color: #095642; font-weight: bold }
+article, footer { border-top: 1px solid #dde5e2; padding-top: 12px }
+article { padding-bottom: 12px }
+.check { width: 23px; height: 23px; border: 1px solid #91aba2; padding: 0 }
+.title { padding: 2px 0; text-align: left; overflow-wrap: anywhere }
+.done { color: #62726e; text-decoration: line-through }
+small { display: block; margin-top: 4px }
+article input { width: 100%; padding: 5px }
+.remove { color: #a23838 }
+p { text-align: center; padding: 28px }
+@media(max-width: 600px) {
+  main { margin: 8px; padding: 12px }
+  section { flex-wrap: wrap }
+  section input { flex-basis: 100% }
+  nav button, .remove { font-size: 14px; padding: 8px 5px }
+}
